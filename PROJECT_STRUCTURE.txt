@@ -1,0 +1,16 @@
+U-LUCK/
+├── mobile-app/       Flutter mobile application
+│   ├── lib/          app entry and shared code
+│   ├── screens/      feature screens
+│   ├── widgets/      reusable UI
+│   ├── models/       typed client models
+│   ├── services/     API, auth and realtime clients
+│   ├── assets/       original art and sound assets
+│   └── animations/   motion definitions
+├── backend/          NestJS server
+│   └── src/          auth, users, games, multiplayer, wallet, rewards, security, notifications
+├── admin-panel/      React/Next.js web administration
+├── database/         PostgreSQL migrations and seed policy
+├── documentation/    architecture and project checklist
+├── testing/          unit, integration and security tests
+└── prototype/        Stage 1 browser-only visual prototype
